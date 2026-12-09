@@ -1,0 +1,7 @@
+geopandas
+rasterio
+numpy
+pandas
+matplotlib
+streamlit
+plotly
